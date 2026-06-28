@@ -1,0 +1,20 @@
+# Environment variables - never commit these
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
